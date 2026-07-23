@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="id">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260723-05-e9a76f4"}');</script><script src="/_sdk/e358eac22bd01364.telemetry_sdk.js" integrity="sha512-KPxp3rw4K8Nu9ceWJc3gyM7srgaZxiFWOVbyu260EYzzAqdz10mfo5xyXrCx+wEKtGo77JbtmwXvFLbwrGzwvw=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modul Ajar Al-Qur'an Hadis Kelas X</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+Pro:wght@400;600;700&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <style>
+        :root {
+            --emerald: #065f46;
+            --emerald-light: #059669;
+            --gold: #b8860b;
+            --gold-light: #d4a843;
+            --cream: #fefce8;
+        }
+        body { font-family: 'Source Serif Pro', serif; }
+        h1,h2,h3,h4 { font-family: 'Playfair Display', serif; }
+        .nav-item { transition: all 0.2s; border-left: 3px solid transparent; }
+        .nav-item.active, .nav-item:hover { border-left-color: var(--gold); background: rgba(5,150,105,0.08); }
+        .info-box { border-left: 4px solid var(--gold); background: linear-gradient(135deg, #fefce8, #fff); }
+        .tadabbur-box { border-left: 4px solid var(--emerald); background: linear-gradient(135deg, #ecfdf5, #fff); }
+        .refleksi-box { border-left: 4px solid #e11d48; background: linear-gradient(135deg, #fff1f2, #fff); }
+        .section-card { animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+        @media (max-width: 768px) { .sidebar { display: none; } .sidebar.open { display: block; position: fixed; z-index: 50; inset: 0; } }
+    </style>
+  <script src="/_sdk/935a53bc2e11fb8d.data_sdk.js" type="text/javascript" integrity="sha512-qr2oyPnEys1WebcOABaRh6hG77r5PWpqeWW6JTKbRJqly/INsfBi31CVNlTmHqjgeLpkVmmHZJUdxSx/32tOFQ=="></script>
+  <script src="/_sdk/6030e540d4419216.resizing_sdk.js" type="text/javascript" integrity="sha512-b5KWzyoXsbWP4smq4sftIi6Kts4YVBpBsz0BwCViwbBJkK64a3/Z6ZMdWA+qnplNcXw4mhZeqvQi3mOosiRJdA=="></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full min-h-screen"><!-- Mobile menu button --> <button id="menu-toggle" class="md:hidden fixed top-4 left-4 z-50 bg-emerald-800 text-white p-2 rounded-lg shadow-lg" aria-label="Toggle menu"> <i data-lucide="menu" style="width:24px;height:24px"></i> </button>
+  <div class="flex w-full min-h-screen"><!-- Sidebar -->
+   <aside id="sidebar" class="sidebar w-72 bg-gradient-to-b from-emerald-900 to-emerald-800 text-white flex-shrink-0 overflow-y-auto" style="min-height:calc(100 * min(var(--vh,1vh),1vh))">
+    <div class="p-5 border-b border-emerald-700">
+     <p class="text-xs uppercase tracking-widest text-emerald-300">Modul Ajar</p>
+     <h2 data-template-id="sidebar-title" class="canva-text text-lg font-bold mt-1 text-yellow-300"></h2>
+     <p class="text-xs text-emerald-200 mt-1">Kelas X | Fase E | KBC 2026</p>
+    </div>
+    <nav class="p-3 space-y-1" id="nav-list" aria-label="Navigasi modul"><button class="nav-item active w-full text-left px-3 py-2 rounded text-sm" data-section="cover">📘 Cover</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="daftar-isi">📖 Daftar Isi</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="identitas">📋 Identitas Modul</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="info-umum">ℹ️ Informasi Umum</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="cp">🎯 Capaian Pembelajaran</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="tp">📌 Tujuan Pembelajaran</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="atp">🗺️ Alur Tujuan Pembelajaran</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="pemantik">❓ Pertanyaan Pemantik</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="materi">📚 Materi Pembelajaran</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="kegiatan">🕌 Kegiatan Pembelajaran</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="diferensiasi">🌈 Diferensiasi</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="asesmen">📊 Asesmen</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="lkpd">📝 LKPD</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="refleksi">❤️ Refleksi</button> <button class="nav-item w-full text-left px-3 py-2 rounded text-sm" data-section="lampiran">📎 Lampiran</button>
+    </nav>
+   </aside><!-- Main Content -->
+   <main class="flex-1 overflow-y-auto bg-gray-50" style="min-height:calc(100 * min(var(--vh,1vh),1vh))"><!-- COVER -->
+    <div class="content-section active" id="section-cover">
+     <div class="relative w-full" style="min-height:calc(90 * min(var(--vh,1vh),1vh))"><img data-template-id="cover-bg-image" class="canva-image absolute inset-0 w-full h-full object-cover opacity-30" loading="lazy">
+      <div class="absolute inset-0 bg-gradient-to-b from-emerald-900/80 to-emerald-800/90"></div>
+      <div class="relative z-10 flex flex-col items-center justify-center text-center p-8" style="min-height:calc(90 * min(var(--vh,1vh),1vh))">
+       <div class="w-20 h-20 bg-yellow-400/20 rounded-full flex items-center justify-center mb-4 border-2 border-yellow-400/50"><span class="text-4xl">🕌</span>
+       </div>
+       <p data-template-id="cover-kemenag" class="canva-text text-emerald-200 text-sm uppercase tracking-widest mb-2"></p>
+       <h1 data-template-id="cover-title" class="canva-text text-white text-4xl md:text-5xl font-black mb-3 drop-shadow-lg"></h1>
+       <h2 data-template-id="cover-subtitle" class="canva-text text-yellow-300 text-xl md:text-2xl font-bold mb-6"></h2>
+       <div class="bg-white/10 backdrop-blur rounded-xl p-6 max-w-md border border-white/20">
+        <p data-template-id="cover-phase" class="canva-text text-emerald-100 mb-1"></p>
+        <p data-template-id="cover-class" class="canva-text text-white font-semibold text-lg mb-1"></p>
+        <p data-template-id="cover-semester" class="canva-text text-emerald-200 mb-3"></p>
+        <div class="border-t border-white/20 pt-3">
+         <p data-template-id="cover-guru" class="canva-text text-yellow-200"></p>
+         <p data-template-id="cover-madrasah" class="canva-text text-emerald-100"></p>
+         <p data-template-id="cover-tahun" class="canva-text text-emerald-200 text-sm mt-1"></p>
+        </div>
+       </div>
+       <div class="mt-6 flex items-center gap-2 text-emerald-200 text-xs"><span>❤️</span>
+        <p data-template-id="cover-kbc" class="canva-text"></p>
+       </div>
+      </div>
+     </div>
+    </div><!-- DAFTAR ISI -->
+    <div class="content-section" id="section-daftar-isi">
+     <div class="max-w-4xl mx-auto p-8">
+      <h2 data-template-id="toc-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="space-y-2 text-gray-700">
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>1. Cover</span><span class="text-gray-400">1</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>2. Daftar Isi</span><span class="text-gray-400">2</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>3. Identitas Modul</span><span class="text-gray-400">3</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>4. Informasi Umum</span><span class="text-gray-400">4</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>5. Capaian Pembelajaran</span><span class="text-gray-400">6</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>6. Tujuan Pembelajaran</span><span class="text-gray-400">8</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>7. Alur Tujuan Pembelajaran</span><span class="text-gray-400">10</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>8. Pertanyaan Pemantik</span><span class="text-gray-400">11</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>9. Materi Pembelajaran</span><span class="text-gray-400">12</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>10. Kegiatan Pembelajaran</span><span class="text-gray-400">25</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>11. Pembelajaran Berdiferensiasi</span><span class="text-gray-400">32</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>12. Asesmen</span><span class="text-gray-400">35</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>13. LKPD</span><span class="text-gray-400">42</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>14. Refleksi</span><span class="text-gray-400">48</span>
+       </div>
+       <div class="flex justify-between py-2 border-b border-gray-200">
+        <span>15. Lampiran</span><span class="text-gray-400">50</span>
+       </div>
+      </div>
+     </div>
+    </div><!-- IDENTITAS MODUL -->
+    <div class="content-section" id="section-identitas">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="identitas-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="bg-white rounded-xl shadow-sm border p-6">
+       <table class="w-full text-left">
+        <tbody class="divide-y divide-gray-100">
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800 w-48">Mata Pelajaran</td>
+          <td class="py-3">Al-Qur'an Hadis</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Fase</td>
+          <td class="py-3">E (Fase E)</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Kelas</td>
+          <td class="py-3">X (Sepuluh)</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Semester</td>
+          <td class="py-3">Ganjil (1)</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Alokasi Waktu</td>
+          <td class="py-3">2 × 45 Menit (4 Pertemuan)</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Topik</td>
+          <td class="py-3">Al-Qur'an sebagai Pedoman Hidup</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Kurikulum</td>
+          <td class="py-3">Kurikulum Berbasis Cinta (KBC) 2026</td>
+         </tr>
+         <tr>
+          <td class="py-3 font-semibold text-emerald-800">Pendekatan</td>
+          <td class="py-3">Deep Learning, Berdiferensiasi</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div><!-- INFORMASI UMUM -->
+    <div class="content-section" id="section-info-umum">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="info-umum-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="space-y-6">
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="text-lg font-bold text-emerald-800 mb-3">A. Karakteristik Peserta Didik</h3>
+        <p class="text-gray-700 leading-relaxed">Peserta didik Kelas X Madrasah Aliyah berada pada tahap perkembangan remaja akhir (15–16 tahun). Mereka memiliki kemampuan berpikir abstrak, kritis, dan reflektif. Pada fase ini, peserta didik membutuhkan pembelajaran yang menyentuh aspek spiritual, emosional, dan intelektual secara bersamaan.</p>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="text-lg font-bold text-emerald-800 mb-3">B. Kompetensi Awal</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-1">
+         <li>Mampu membaca Al-Qur'an dengan tajwid dasar</li>
+         <li>Mengenal konsep wahyu dan sejarah turunnya Al-Qur'an</li>
+         <li>Memahami fungsi Al-Qur'an secara umum</li>
+         <li>Menghafal beberapa surah pendek</li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="text-lg font-bold text-emerald-800 mb-3">C. Model Pembelajaran</h3>
+        <div class="grid md:grid-cols-3 gap-4">
+         <div class="bg-emerald-50 p-4 rounded-lg text-center">
+          <p class="text-2xl mb-2">🧠</p>
+          <p class="font-semibold text-emerald-800">Meaningful Learning</p>
+          <p class="text-xs text-gray-600 mt-1">Pembelajaran bermakna</p>
+         </div>
+         <div class="bg-emerald-50 p-4 rounded-lg text-center">
+          <p class="text-2xl mb-2">🙏</p>
+          <p class="font-semibold text-emerald-800">Mindful Learning</p>
+          <p class="text-xs text-gray-600 mt-1">Pembelajaran penuh kesadaran</p>
+         </div>
+         <div class="bg-emerald-50 p-4 rounded-lg text-center">
+          <p class="text-2xl mb-2">😊</p>
+          <p class="font-semibold text-emerald-800">Joyful Learning</p>
+          <p class="text-xs text-gray-600 mt-1">Pembelajaran menyenangkan</p>
+         </div>
+        </div>
+       </div>
+       <div class="info-box rounded-lg p-5">
+        <p class="font-bold text-yellow-800 mb-2">💡 Tahukah Kamu?</p>
+        <p data-template-id="info-tahukah" class="canva-text text-gray-700"></p>
+       </div>
+      </div>
+     </div>
+    </div><!-- CAPAIAN PEMBELAJARAN -->
+    <div class="content-section" id="section-cp">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="cp-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2><img data-template-id="cp-image" class="canva-image w-full h-48 object-cover rounded-xl mb-6" loading="lazy">
+      <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+       <h3 class="text-lg font-bold text-emerald-800 mb-3">Capaian Pembelajaran Fase E (Kelas X)</h3>
+       <div class="bg-emerald-50 p-5 rounded-lg border border-emerald-200">
+        <p data-template-id="cp-content" class="canva-text text-gray-800 leading-relaxed"></p>
+       </div>
+      </div>
+      <div class="bg-white rounded-xl shadow-sm border p-6">
+       <h3 class="text-lg font-bold text-emerald-800 mb-3">Elemen Capaian Pembelajaran</h3>
+       <table class="w-full border-collapse">
+        <thead>
+         <tr class="bg-emerald-800 text-white">
+          <th class="p-3 text-left rounded-tl-lg">Elemen</th>
+          <th class="p-3 text-left rounded-tr-lg">Deskripsi</th>
+         </tr>
+        </thead>
+        <tbody class="divide-y">
+         <tr>
+          <td class="p-3 font-semibold text-emerald-700">Al-Qur'an</td>
+          <td class="p-3 text-gray-700">Peserta didik mampu membaca, menghafal, memahami, dan menganalisis ayat-ayat Al-Qur'an terkait kedudukan dan fungsi Al-Qur'an sebagai pedoman hidup manusia serta mengamalkannya dalam kehidupan sehari-hari.</td>
+         </tr>
+         <tr>
+          <td class="p-3 font-semibold text-emerald-700">Hadis</td>
+          <td class="p-3 text-gray-700">Peserta didik mampu membaca, menghafal, memahami, dan menganalisis hadis-hadis tentang keutamaan membaca dan mengamalkan Al-Qur'an serta mengintegrasikan nilainya dalam perilaku sehari-hari.</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div><!-- TUJUAN PEMBELAJARAN -->
+    <div class="content-section" id="section-tp">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="tp-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="bg-white rounded-xl shadow-sm border p-6">
+       <p class="text-sm text-gray-500 mb-4">Format ABCD: Audience, Behavior, Condition, Degree</p>
+       <div class="space-y-4">
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">1</span>
+         <p class="text-gray-700">Setelah mengikuti pembelajaran dengan pendekatan Deep Learning, peserta didik mampu <strong>membaca</strong> Q.S. Al-Baqarah/2:2 dan Q.S. An-Nisa/4:82 dengan tajwid yang benar secara mandiri.</p>
+        </div>
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">2</span>
+         <p class="text-gray-700">Setelah melakukan tadabbur ayat, peserta didik mampu <strong>menjelaskan</strong> kedudukan Al-Qur'an sebagai pedoman hidup manusia dengan merujuk pada ayat dan hadis yang relevan secara tepat.</p>
+        </div>
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">3</span>
+         <p class="text-gray-700">Melalui diskusi kolaboratif, peserta didik mampu <strong>menganalisis</strong> fungsi Al-Qur'an sebagai petunjuk, rahmat, obat, dan pembeda dengan menghubungkannya pada konteks kehidupan sehari-hari.</p>
+        </div>
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">4</span>
+         <p class="text-gray-700">Setelah mempelajari hadis riwayat al-Bukhari dan Muslim, peserta didik mampu <strong>menghafal</strong> hadis tentang keutamaan membaca Al-Qur'an dengan fasih.</p>
+        </div>
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">5</span>
+         <p class="text-gray-700">Melalui refleksi berbasis cinta, peserta didik mampu <strong>menyimpulkan</strong> hikmah menjadikan Al-Qur'an sebagai pedoman hidup dan menuliskannya dalam bentuk esai reflektif.</p>
+        </div>
+        <div class="flex gap-3 items-start">
+         <span class="bg-emerald-100 text-emerald-800 font-bold rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">6</span>
+         <p class="text-gray-700">Setelah seluruh rangkaian pembelajaran, peserta didik mampu <strong>menunjukkan</strong> perilaku mencintai Al-Qur'an dalam aktivitas sehari-hari yang dibuktikan melalui jurnal amal.</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- ATP -->
+    <div class="content-section" id="section-atp">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="atp-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="overflow-x-auto bg-white rounded-xl shadow-sm border">
+       <table class="w-full text-sm">
+        <thead>
+         <tr class="bg-emerald-800 text-white">
+          <th class="p-3">Pertemuan</th>
+          <th class="p-3">Tujuan Pembelajaran</th>
+          <th class="p-3">Indikator</th>
+          <th class="p-3">Nilai Cinta</th>
+         </tr>
+        </thead>
+        <tbody class="divide-y">
+         <tr>
+          <td class="p-3 text-center font-bold">1</td>
+          <td class="p-3">Membaca dan memahami Q.S. Al-Baqarah/2:2</td>
+          <td class="p-3">Membaca dengan tajwid benar, mengidentifikasi pokok kandungan ayat</td>
+          <td class="p-3 text-center">❤️ Cinta Al-Qur'an</td>
+         </tr>
+         <tr class="bg-gray-50">
+          <td class="p-3 text-center font-bold">2</td>
+          <td class="p-3">Menganalisis fungsi Al-Qur'an sebagai pedoman</td>
+          <td class="p-3">Menyebutkan 4 fungsi Al-Qur'an dengan dalil</td>
+          <td class="p-3 text-center">❤️ Cinta Allah</td>
+         </tr>
+         <tr>
+          <td class="p-3 text-center font-bold">3</td>
+          <td class="p-3">Menghafal dan memahami hadis keutamaan Al-Qur'an</td>
+          <td class="p-3">Menghafal hadis dengan fasih, menjelaskan makna</td>
+          <td class="p-3 text-center">❤️ Cinta Rasul</td>
+         </tr>
+         <tr class="bg-gray-50">
+          <td class="p-3 text-center font-bold">4</td>
+          <td class="p-3">Refleksi dan implementasi nilai-nilai Al-Qur'an</td>
+          <td class="p-3">Menulis esai reflektif, menyusun rencana amal</td>
+          <td class="p-3 text-center">❤️ Cinta Ilmu</td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </div>
+    </div><!-- PERTANYAAN PEMANTIK -->
+    <div class="content-section" id="section-pemantik">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="pemantik-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="bg-white rounded-xl shadow-sm border p-6 space-y-4">
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Mengapa Allah SWT menurunkan Al-Qur'an kepada umat manusia? Apa yang akan terjadi jika manusia hidup tanpa pedoman?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Bagaimana cara membuktikan bahwa Al-Qur'an benar-benar menjadi pedoman dalam kehidupan sehari-hari, bukan sekadar dibaca?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Jika Al-Qur'an disebut sebagai "obat" (syifa'), penyakit apa saja yang dapat disembuhkannya?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Apa perbedaan antara orang yang membaca Al-Qur'an dengan yang tidak, menurut hadis Nabi SAW?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Bagaimana kita bisa mencintai Al-Qur'an sebagaimana para sahabat Nabi mencintainya?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Mengapa generasi muda saat ini cenderung jauh dari Al-Qur'an? Apa solusinya?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Apakah mungkin seseorang mengaku cinta kepada Allah tetapi tidak membaca Al-Qur'an? Jelaskan analisismu!</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Bagaimana teknologi digital dapat dimanfaatkan untuk meningkatkan interaksi dengan Al-Qur'an?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Apa yang dimaksud dengan "tadabbur Al-Qur'an" dan mengapa Allah memerintahkannya dalam Q.S. An-Nisa/4:82?</p>
+       </div>
+       <div class="flex gap-3 items-start">
+        <span class="text-yellow-500 text-xl">❓</span>
+        <p class="text-gray-700">Jika Al-Qur'an adalah surat cinta dari Allah kepada hamba-Nya, bagaimana seharusnya kita meresponsnya?</p>
+       </div>
+      </div>
+     </div>
+    </div><!-- MATERI PEMBELAJARAN -->
+    <div class="content-section" id="section-materi">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="materi-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2><img data-template-id="materi-image" class="canva-image w-full h-56 object-cover rounded-xl mb-6" loading="lazy"> <!-- Submateri 1 -->
+      <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+       <h3 class="text-xl font-bold text-emerald-800 mb-4">A. Pengertian dan Kedudukan Al-Qur'an</h3>
+       <p class="text-gray-700 leading-relaxed mb-4">Al-Qur'an secara bahasa berasal dari kata <em>qara'a – yaqra'u – qur'ānan</em> yang berarti "bacaan" atau "yang dibaca." Secara istilah, Al-Qur'an adalah Kalam Allah SWT yang diturunkan kepada Nabi Muhammad SAW melalui perantaraan Malaikat Jibril, tertulis dalam mushaf, diriwayatkan secara mutawatir, dan membacanya bernilai ibadah.</p>
+       <div class="tadabbur-box rounded-lg p-5 my-4">
+        <p class="font-bold text-emerald-800 mb-2">🕌 Tadabbur Ayat</p>
+        <p class="text-right text-xl font-semibold text-emerald-900 mb-2" dir="rtl">ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِّلْمُتَّقِينَ</p>
+        <p class="text-gray-700 italic">"Kitab (Al-Qur'an) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa." (Q.S. Al-Baqarah/2:2)</p>
+       </div>
+       <h4 class="font-bold text-emerald-700 mt-4 mb-2">Tafsir Ringkas:</h4>
+       <p class="text-gray-700 leading-relaxed mb-4">Ayat ini menegaskan bahwa Al-Qur'an adalah kitab yang terjaga kemurniannya, tidak ada keraguan sedikitpun di dalamnya. Ia menjadi petunjuk (hudā) bagi orang-orang bertakwa — mereka yang hatinya terbuka untuk menerima kebenaran dan menjadikannya panduan hidup.</p>
+       <div class="info-box rounded-lg p-5 my-4">
+        <p class="font-bold text-yellow-800 mb-2">📜 Hadis</p>
+        <p class="text-gray-700 mb-2"><strong>عَنْ عُثْمَانَ بْنِ عَفَّانَ رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</strong></p>
+        <p class="text-gray-600 italic">"Sebaik-baik kalian adalah yang mempelajari Al-Qur'an dan mengajarkannya." (HR. al-Bukhari)</p>
+       </div>
+       <div class="refleksi-box rounded-lg p-5 my-4">
+        <p class="font-bold text-rose-800 mb-2">❤️ Refleksi Cinta</p>
+        <p data-template-id="refleksi-1" class="canva-text text-gray-700"></p>
+       </div>
+      </div><!-- Submateri 2 -->
+      <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+       <h3 class="text-xl font-bold text-emerald-800 mb-4">B. Fungsi Al-Qur'an dalam Kehidupan</h3>
+       <div class="grid md:grid-cols-2 gap-4 mb-4">
+        <div class="bg-emerald-50 p-4 rounded-lg border border-emerald-200">
+         <p class="font-bold text-emerald-800">1. Al-Hudā (Petunjuk)</p>
+         <p class="text-sm text-gray-600 mt-1">Memberikan arah yang benar dalam setiap aspek kehidupan</p>
+        </div>
+        <div class="bg-emerald-50 p-4 rounded-lg border border-emerald-200">
+         <p class="font-bold text-emerald-800">2. Asy-Syifā' (Obat)</p>
+         <p class="text-sm text-gray-600 mt-1">Menyembuhkan penyakit hati dan jiwa</p>
+        </div>
+        <div class="bg-emerald-50 p-4 rounded-lg border border-emerald-200">
+         <p class="font-bold text-emerald-800">3. Ar-Rahmah (Rahmat)</p>
+         <p class="text-sm text-gray-600 mt-1">Kasih sayang Allah kepada seluruh alam</p>
+        </div>
+        <div class="bg-emerald-50 p-4 rounded-lg border border-emerald-200">
+         <p class="font-bold text-emerald-800">4. Al-Furqān (Pembeda)</p>
+         <p class="text-sm text-gray-600 mt-1">Membedakan yang haq dan yang batil</p>
+        </div>
+       </div>
+       <div class="tadabbur-box rounded-lg p-5 my-4">
+        <p class="font-bold text-emerald-800 mb-2">🕌 Tadabbur Ayat</p>
+        <p class="text-right text-xl font-semibold text-emerald-900 mb-2" dir="rtl">أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَـٰفًا كَثِيرًا</p>
+        <p class="text-gray-700 italic">"Maka apakah mereka tidak mentadabburi Al-Qur'an? Sekiranya Al-Qur'an itu bukan dari sisi Allah, niscaya mereka akan menemukan banyak pertentangan di dalamnya." (Q.S. An-Nisa/4:82)</p>
+       </div>
+      </div><!-- Studi Kasus -->
+      <div class="bg-yellow-50 rounded-xl border border-yellow-200 p-6 mb-6">
+       <h3 class="font-bold text-yellow-800 mb-3">📖 Studi Kasus</h3>
+       <p class="text-gray-700 leading-relaxed">Ahmad adalah seorang siswa yang sebelumnya merasa hampa dan tidak memiliki arah hidup. Ia sering merasa cemas dan gelisah. Setelah mengikuti program tahfidz dan tadabbur Al-Qur'an di madrasahnya, ia merasakan ketenangan luar biasa. Ia mulai menjadikan Al-Qur'an sebagai teman sehari-hari. Nilainya meningkat, akhlaknya membaik, dan hubungannya dengan keluarga semakin harmonis.</p>
+       <p class="text-gray-600 mt-3 italic">Pertanyaan: Analisis bagaimana fungsi Al-Qur'an sebagai "syifa'" (obat) terbukti dalam kisah Ahmad!</p>
+      </div>
+     </div>
+    </div><!-- KEGIATAN PEMBELAJARAN -->
+    <div class="content-section" id="section-kegiatan">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="kegiatan-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2><img data-template-id="kegiatan-image" class="canva-image w-full h-48 object-cover rounded-xl mb-6" loading="lazy"> <!-- Pendahuluan -->
+      <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+       <h3 class="text-xl font-bold text-emerald-800 mb-4 flex items-center gap-2">🌅 Pendahuluan <span class="text-sm font-normal text-gray-500">(15 menit)</span></h3>
+       <div class="space-y-3 text-gray-700">
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Guru mengucapkan salam dan memimpin doa pembuka</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Apersepsi: "Siapa yang tadi pagi membaca Al-Qur'an?"</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Ice Breaking: Kuis cepat tentang nama-nama lain Al-Qur'an</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Motivasi: Menayangkan video pendek tentang penghafal Qur'an cilik</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Asesmen diagnostik: Lembar cek pemahaman awal</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Penyampaian tujuan pembelajaran dan kontrak belajar</p>
+        </div>
+       </div>
+      </div><!-- Inti -->
+      <div class="bg-white rounded-xl shadow-sm border p-6 mb-6">
+       <h3 class="text-xl font-bold text-emerald-800 mb-4 flex items-center gap-2">📚 Kegiatan Inti <span class="text-sm font-normal text-gray-500">(60 menit)</span></h3>
+       <div class="border-l-4 border-emerald-500 pl-4 mb-5">
+        <h4 class="font-bold text-emerald-700 mb-2">Tahap 1: Meaningful Learning (20 menit)</h4>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Guru:</strong> Membimbing peserta didik membaca Q.S. Al-Baqarah/2:2 secara tartil, menjelaskan makna mufradat.</p>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Peserta Didik:</strong> Membaca berpasangan, mencatat mufradat, mendiskusikan makna ayat.</p>
+        <p class="text-sm text-gray-600"><strong>Nilai Cinta:</strong> ❤️ Cinta Al-Qur'an, Cinta Ilmu</p>
+       </div>
+       <div class="border-l-4 border-yellow-500 pl-4 mb-5">
+        <h4 class="font-bold text-yellow-700 mb-2">Tahap 2: Mindful Learning (20 menit)</h4>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Guru:</strong> Memfasilitasi tadabbur ayat, mengajukan pertanyaan reflektif.</p>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Peserta Didik:</strong> Menulis refleksi personal, sharing dalam kelompok kecil.</p>
+        <p class="text-sm text-gray-600"><strong>Nilai Cinta:</strong> ❤️ Cinta Allah, Cinta Diri Sendiri</p>
+       </div>
+       <div class="border-l-4 border-rose-500 pl-4">
+        <h4 class="font-bold text-rose-700 mb-2">Tahap 3: Joyful Learning (20 menit)</h4>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Guru:</strong> Mengorganisir presentasi kelompok dan gallery walk.</p>
+        <p class="text-sm text-gray-600 mb-2"><strong>Aktivitas Peserta Didik:</strong> Membuat infografis sederhana, presentasi kreatif.</p>
+        <p class="text-sm text-gray-600"><strong>Nilai Cinta:</strong> ❤️ Cinta Sesama, Cinta Bangsa</p>
+       </div>
+      </div><!-- Penutup -->
+      <div class="bg-white rounded-xl shadow-sm border p-6">
+       <h3 class="text-xl font-bold text-emerald-800 mb-4 flex items-center gap-2">🤲 Penutup <span class="text-sm font-normal text-gray-500">(15 menit)</span></h3>
+       <div class="space-y-3 text-gray-700">
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Refleksi bersama: "Apa yang paling berkesan hari ini?"</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Kesimpulan oleh peserta didik dengan bimbingan guru</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Penguatan karakter dan motivasi</p>
+        </div>
+        <div class="flex gap-2">
+         <span class="text-emerald-600">✓</span>
+         <p>Doa penutup</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- DIFERENSIASI -->
+    <div class="content-section" id="section-diferensiasi">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="dif-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="grid md:grid-cols-3 gap-4">
+       <div class="bg-white rounded-xl shadow-sm border p-5">
+        <div class="text-3xl mb-3">
+         📖
+        </div>
+        <h3 class="font-bold text-emerald-800 mb-2">Diferensiasi Konten</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+         <li>• <strong>Pemula:</strong> Teks dengan terjemah dan mufradat</li>
+         <li>• <strong>Menengah:</strong> Tafsir ringkas + analisis</li>
+         <li>• <strong>Mahir:</strong> Perbandingan tafsir + kontekstualisasi</li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-5">
+        <div class="text-3xl mb-3">
+         ⚙️
+        </div>
+        <h3 class="font-bold text-emerald-800 mb-2">Diferensiasi Proses</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+         <li>• <strong>Visual:</strong> Infografis, peta konsep</li>
+         <li>• <strong>Auditori:</strong> Podcast tadabbur</li>
+         <li>• <strong>Kinestetik:</strong> Role play, gallery walk</li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-5">
+        <div class="text-3xl mb-3">
+         🎨
+        </div>
+        <h3 class="font-bold text-emerald-800 mb-2">Diferensiasi Produk</h3>
+        <ul class="text-sm text-gray-600 space-y-1">
+         <li>• <strong>Esai:</strong> Refleksi tertulis</li>
+         <li>• <strong>Visual:</strong> Poster/infografis</li>
+         <li>• <strong>Digital:</strong> Video pendek/podcast</li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </div><!-- ASESMEN -->
+    <div class="content-section" id="section-asesmen">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="asesmen-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="space-y-6"><!-- PG -->
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="font-bold text-emerald-800 mb-4">A. Pilihan Ganda</h3>
+        <div class="space-y-4">
+         <div class="border-b pb-4">
+          <p class="font-semibold text-gray-800 mb-2">1. Fungsi Al-Qur'an yang ditunjukkan oleh Q.S. Al-Baqarah/2:2 adalah...</p>
+          <div class="grid grid-cols-1 gap-1 text-gray-600 text-sm ml-4">
+           <p>a. Sebagai obat penyakit</p>
+           <p>b. Sebagai petunjuk bagi orang bertakwa</p>
+           <p>c. Sebagai pembeda antara haq dan batil</p>
+           <p>d. Sebagai rahmat bagi seluruh alam</p>
+           <p>e. Sebagai peringatan bagi orang kafir</p>
+          </div>
+          <p class="text-xs text-emerald-600 mt-2">Kunci: B | Level: C2 (Memahami)</p>
+         </div>
+         <div class="border-b pb-4">
+          <p class="font-semibold text-gray-800 mb-2">2. Hadis "Khairukum man ta'allama al-Qur'ana wa 'allamahu" diriwayatkan oleh...</p>
+          <div class="grid grid-cols-1 gap-1 text-gray-600 text-sm ml-4">
+           <p>a. Muslim</p>
+           <p>b. Al-Bukhari</p>
+           <p>c. At-Tirmidzi</p>
+           <p>d. Abu Dawud</p>
+           <p>e. An-Nasa'i</p>
+          </div>
+          <p class="text-xs text-emerald-600 mt-2">Kunci: B | Level: C1 (Mengingat)</p>
+         </div>
+         <div>
+          <p class="font-semibold text-gray-800 mb-2">3. Mengapa Allah memerintahkan manusia untuk mentadabburi Al-Qur'an dalam Q.S. An-Nisa/4:82? Hal ini menunjukkan fungsi Al-Qur'an sebagai...</p>
+          <div class="grid grid-cols-1 gap-1 text-gray-600 text-sm ml-4">
+           <p>a. Kitab yang harus dihafal seluruhnya</p>
+           <p>b. Bukti kemukjizatan yang tidak ada pertentangan di dalamnya</p>
+           <p>c. Kitab sejarah umat terdahulu</p>
+           <p>d. Petunjuk khusus untuk para ulama</p>
+           <p>e. Sumber hukum satu-satunya</p>
+          </div>
+          <p class="text-xs text-emerald-600 mt-2">Kunci: B | Level: C4 (Menganalisis)</p>
+         </div>
+        </div>
+       </div><!-- Esai -->
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="font-bold text-emerald-800 mb-4">B. Esai HOTS</h3>
+        <div class="space-y-4">
+         <div class="border-b pb-4">
+          <p class="font-semibold text-gray-800">1. Analisis hubungan antara tadabbur Al-Qur'an (Q.S. An-Nisa/4:82) dengan pembentukan karakter generasi muda di era digital! Sertakan contoh konkret. (Skor: 20)</p>
+         </div>
+         <div>
+          <p class="font-semibold text-gray-800">2. Evaluasi implementasi nilai-nilai Al-Qur'an sebagai pedoman hidup dalam konteks kehidupan bermasyarakat di Indonesia. Bagaimana caranya agar nilai Qur'ani tetap relevan? (Skor: 20)</p>
+         </div>
+        </div>
+       </div><!-- Rubrik -->
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="font-bold text-emerald-800 mb-4">C. Rubrik Penilaian Esai</h3>
+        <div class="overflow-x-auto">
+         <table class="w-full text-sm border-collapse">
+          <thead>
+           <tr class="bg-emerald-800 text-white">
+            <th class="p-2">Aspek</th>
+            <th class="p-2">Skor 4</th>
+            <th class="p-2">Skor 3</th>
+            <th class="p-2">Skor 2</th>
+            <th class="p-2">Skor 1</th>
+           </tr>
+          </thead>
+          <tbody class="divide-y">
+           <tr>
+            <td class="p-2 font-semibold">Ketepatan dalil</td>
+            <td class="p-2 text-xs">Sangat tepat, lengkap</td>
+            <td class="p-2 text-xs">Tepat, kurang lengkap</td>
+            <td class="p-2 text-xs">Kurang tepat</td>
+            <td class="p-2 text-xs">Tidak tepat</td>
+           </tr>
+           <tr>
+            <td class="p-2 font-semibold">Analisis</td>
+            <td class="p-2 text-xs">Mendalam, kritis</td>
+            <td class="p-2 text-xs">Cukup mendalam</td>
+            <td class="p-2 text-xs">Dangkal</td>
+            <td class="p-2 text-xs">Tidak ada analisis</td>
+           </tr>
+           <tr>
+            <td class="p-2 font-semibold">Relevansi</td>
+            <td class="p-2 text-xs">Sangat kontekstual</td>
+            <td class="p-2 text-xs">Kontekstual</td>
+            <td class="p-2 text-xs">Kurang kontekstual</td>
+            <td class="p-2 text-xs">Tidak relevan</td>
+           </tr>
+          </tbody>
+         </table>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- LKPD -->
+    <div class="content-section" id="section-lkpd">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="lkpd-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="bg-white rounded-xl shadow-sm border p-6">
+       <div class="bg-emerald-50 p-4 rounded-lg mb-4 border border-emerald-200">
+        <p class="font-bold text-emerald-800">Tujuan LKPD:</p>
+        <p class="text-gray-700 text-sm">Memfasilitasi peserta didik dalam melakukan tadabbur Q.S. Al-Baqarah/2:2 dan menganalisis implementasinya dalam kehidupan.</p>
+       </div>
+       <h3 class="font-bold text-emerald-800 mb-3">Aktivitas 1: Tadabbur Mandiri</h3>
+       <div class="bg-gray-50 p-4 rounded-lg mb-4 border">
+        <p class="text-gray-700 mb-2">Bacalah Q.S. Al-Baqarah/2:2 dengan tartil, kemudian jawab:</p>
+        <ol class="list-decimal list-inside text-gray-600 text-sm space-y-2">
+         <li>Tuliskan mufradat penting dan maknanya!</li>
+         <li>Siapakah yang dimaksud "al-muttaqīn"? Jelaskan ciri-cirinya!</li>
+         <li>Mengapa Al-Qur'an disebut "lā raiba fīh"?</li>
+         <li>Bagaimana ayat ini memotivasi kita untuk lebih mencintai Al-Qur'an?</li>
+        </ol>
+       </div>
+       <h3 class="font-bold text-emerald-800 mb-3">Aktivitas 2: Diskusi Kelompok</h3>
+       <div class="bg-gray-50 p-4 rounded-lg mb-4 border">
+        <p class="text-gray-700 mb-2">Diskusikan dalam kelompok (4–5 orang):</p>
+        <p class="text-gray-600 text-sm">"Bagaimana cara menjadikan Al-Qur'an sebagai pedoman hidup di era digital? Buatlah 5 langkah konkret yang bisa dilakukan remaja!"</p>
+       </div>
+       <h3 class="font-bold text-emerald-800 mb-3">Aktivitas 3: Refleksi Cinta</h3>
+       <div class="refleksi-box rounded-lg p-4">
+        <p class="text-gray-700 text-sm">Tuliskan surat cinta kepada Al-Qur'an (minimal 100 kata). Ceritakan pengalamanmu berinteraksi dengan Al-Qur'an dan bagaimana Al-Qur'an mengubah hidupmu!</p>
+       </div>
+      </div>
+     </div>
+    </div><!-- REFLEKSI -->
+    <div class="content-section" id="section-refleksi">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="refleksi-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2><img data-template-id="refleksi-image" class="canva-image w-full h-48 object-cover rounded-xl mb-6" loading="lazy">
+      <div class="grid md:grid-cols-2 gap-6">
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="font-bold text-emerald-800 mb-3">🧑‍🏫 Refleksi Guru</h3>
+        <ul class="text-gray-600 text-sm space-y-2">
+         <li>• Apakah tujuan pembelajaran tercapai?</li>
+         <li>• Apakah peserta didik terlibat aktif?</li>
+         <li>• Strategi apa yang paling efektif?</li>
+         <li>• Apa yang perlu diperbaiki?</li>
+         <li>• Apakah nilai-nilai cinta tersampaikan?</li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-6">
+        <h3 class="font-bold text-emerald-800 mb-3">🧑‍🎓 Refleksi Peserta Didik</h3>
+        <ul class="text-gray-600 text-sm space-y-2">
+         <li>• Apa yang paling berkesan dari pembelajaran hari ini?</li>
+         <li>• Apa yang sudah saya pahami dengan baik?</li>
+         <li>• Apa yang masih perlu saya pelajari?</li>
+         <li>• Bagaimana saya akan mengamalkan ilmu ini?</li>
+         <li>• Rasa cinta apa yang tumbuh dalam hati saya?</li>
+        </ul>
+       </div>
+      </div>
+     </div>
+    </div><!-- LAMPIRAN -->
+    <div class="content-section" id="section-lampiran">
+     <div class="max-w-4xl mx-auto p-8 section-card">
+      <h2 data-template-id="lampiran-title" class="canva-text text-3xl font-bold text-emerald-900 mb-6 border-b-2 border-yellow-500 pb-3"></h2>
+      <div class="space-y-4">
+       <div class="bg-white rounded-xl shadow-sm border p-5">
+        <h3 class="font-bold text-emerald-800 mb-2">📚 Daftar Pustaka</h3>
+        <ul class="text-gray-600 text-sm space-y-1">
+         <li>• Kementerian Agama RI. (2026). <em>Capaian Pembelajaran Al-Qur'an Hadis Fase E.</em></li>
+         <li>• Kementerian Agama RI. (2026). <em>Panduan Kurikulum Berbasis Cinta.</em></li>
+         <li>• Al-Qur'an dan Terjemahnya. Kementerian Agama RI.</li>
+         <li>• Tafsir Al-Muyassar. Kementerian Agama Saudi Arabia.</li>
+         <li>• Shahih al-Bukhari. Imam al-Bukhari.</li>
+         <li>• Shahih Muslim. Imam Muslim.</li>
+        </ul>
+       </div>
+       <div class="bg-white rounded-xl shadow-sm border p-5">
+        <h3 class="font-bold text-emerald-800 mb-2">🎬 Media Pembelajaran</h3>
+        <ul class="text-gray-600 text-sm space-y-1">
+         <li>• Video: Tadabbur Q.S. Al-Baqarah/2:2 (YouTube — placeholder)</li>
+         <li>• Audio: Murottal Syaikh Misyari Rasyid</li>
+         <li>• Website: quran.kemenag.go.id</li>
+         <li>• Aplikasi: Al-Qur'an Kemenag</li>
+        </ul>
+       </div>
+      </div><!-- Footer -->
+      <div class="mt-12 pt-6 border-t border-gray-200 text-center">
+       <p data-template-id="footer-text" class="canva-text text-sm text-gray-500"></p>
+      </div>
+     </div>
+    </div>
+   </main>
+  </div>
+  <script src="/_sdk/c939c145c3c74230.editing_sdk.js" integrity="sha512-jh2pv/gl9Gzzn5dxfzwQO4wkqtnAQIim+LIUDYfVu2cdqPkQV2MqbjsDUW5IYbrSZFjRlOBrIWzlvWDXQYxOjg=="></script>
+  <script>
+        // Navigation
+        const navButtons = document.querySelectorAll('.nav-item');
+        const sections = document.querySelectorAll('.content-section');
+
+        navButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const target = btn.dataset.section;
+                navButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                sections.forEach(s => s.classList.remove('active'));
+                document.getElementById('section-' + target).classList.add('active');
+                // Close mobile menu
+                document.getElementById('sidebar').classList.remove('open');
+            });
+        });
+
+        // Mobile menu
+        document.getElementById('menu-toggle').addEventListener('click', () => {
+            document.getElementById('sidebar').classList.toggle('open');
+        });
+
+        lucide.createIcons();
+    </script>
+ </body>
+</html>
